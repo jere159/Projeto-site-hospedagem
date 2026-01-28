@@ -1,0 +1,350 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.topo{
+    background-color: #fff;
+    height: 100px;
+    position: relative;
+}
+
+.topo h1{
+    font-size: 32px;
+    color: #000000;
+}
+
+.topo p{
+    font-size: 16px;
+    color: #2f86d6;
+    font-weight: 600;
+}
+
+.topo .links-topo{
+    position: absolute;
+    right: 15%;
+    top: 50%;
+    word-spacing: 20px;
+}
+
+.links-topo a{
+    font-size: 18px;
+    color: #233032;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.topo div img{
+    width: 80px;
+}
+
+.topo-imagem{
+    position: absolute;
+    left: 15%;
+    top: 10%;
+}
+
+.logo-texto{
+    position: absolute;
+    left: 22%;
+    top: 10%;
+}
+
+
+.banner{
+    background-color: #2f86d6;
+    height: 80vh;
+    position: relative;
+}
+
+.banner img{
+    position: absolute;
+    bottom: 15%;
+    right: 11%;
+    width: 35%;
+}
+
+.banner-texto div{
+    position: absolute;
+    bottom: 35%;
+    left: 13%;
+
+}
+.banner p{
+    font-size: 16px;
+    color:#fff;
+    width: 50%;
+}
+
+.banner h2{
+    font-size: 28px;
+    color: #fff;
+    padding: 10px 0;
+    width: 500px;
+}
+
+
+.anuncio1{
+    background-color: #233032;;
+}
+
+.anuncio1 div{
+    position: relative;
+    padding: 40px 0;
+}
+
+.anuncio1 div h2{
+    font-size: 24px;
+    color: #fff;
+    width: 550px;
+    margin-left: 18%;
+}
+
+.anuncio1 div a{
+    font-size: 18px;
+    background-color: #2f86d6;
+    color: #fff;
+    position: absolute;
+    top: 40px;
+    right: 15%;
+    font-weight: 700;
+    padding: 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.anuncio1 div a img{
+    position: absolute;
+    top: 25px;
+    left: 0;
+    width: 20px;
+    margin-left: 20px;
+}
+
+.anuncio1 span{
+    margin-left: 30px;
+}
+
+.anuncio1 p{
+    font-size: 16px;
+    color: #fff;
+    width: 550px;
+    margin-left: 18%;
+}
+
+
+.informacoes{
+    background-color: #fff;
+    padding: 100px 0px;
+    text-align: center;
+}
+
+.informacoes h2{
+    font-size: 32px;
+    color: #000000;
+    margin: 0px auto 0px;
+}
+
+.informacoes span{
+    font-size: 32px;
+    color: #2f86d6;
+}
+
+.icones-info{
+    position: relative;
+    height: 240px;
+    display: flex;
+}
+
+.icones-info div{
+    width: 33%;
+    position: relative;
+    top: 0;
+    padding: 30px 80px;
+}
+
+.card1{
+    left: 10%;
+}
+
+.card2{
+    left: 0%;
+}
+
+.card3{
+    right: 10%;
+}
+
+.icones-info div img{
+    width: 100px;
+}
+
+.icones-info div h3{
+    margin: 20px;
+}
+
+.planos{
+    background-color: #f1f3f7;
+    padding: 100px 0px;
+}
+
+.planos h2{
+    font-size: 32px;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.planos span{
+    color: #2f86d6;
+}
+
+table{
+    border-radius: 4px;
+    margin: auto;
+    box-shadow: 0px 2px 40px 15px rgba(47, 134, 214, 1);
+}
+
+table thead th{
+    text-align: center;
+    padding: 20px 0px;
+    background-color: #fff;
+}
+
+table thead th img{
+    width: 100px;
+    margin: 0;
+}
+
+.planos h3{
+    font-size: 18px;
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+.planos p{
+    font-size: 13px;
+    color: #a89f9f;
+    max-width: 150px;
+    margin: auto;
+    padding-top: 10px;
+    font-weight: 500;
+}
+
+table tbody td{
+    width: 250px;
+    max-width: 1024px;
+    text-align: center;
+    font-weight: 500;
+    padding: 15px;
+}
+
+.linha-impar{
+    font-size: 16px;
+    background-color: #f6f6f6;
+}
+
+.linha-par{
+    font-size: 16px;
+    background-color: #fff;
+}
+
+.anuncio2{
+    background-color: #2f86d6;
+}
+
+.anuncio2 div{
+    position: relative;
+    padding: 40px 0;
+}
+
+.anuncio2 div h2{
+    font-size: 24px;
+    color: #fff;
+    width: 550px;
+    margin-left: 18%;
+}
+
+.anuncio2 div a{
+    font-size: 18px;
+    background-color: #233032;
+    color: #fff;
+    position: absolute;
+    top: 40px;
+    right: 15%;
+    font-weight: 700;
+    padding: 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.anuncio2 div a img{
+    position: absolute;
+    top: 25px;
+    left: 0;
+    width: 20px;
+    margin-left: 20px;
+}
+
+.anuncio2 span{
+    margin-left: 30px;
+}
+
+.rodape{
+    background-color: #fff;
+    width: 320px;
+    position: relative;
+    margin: 70px auto 40px;
+}
+
+.rodape img{
+    width: 80px;
+}
+
+.rodape div{
+    position: absolute;
+    left: 95px;
+    top: 0;
+}
+
+.rodape h3{
+    font-size: 16px;
+    color: #2f86d6;
+    font-weight: 600;
+}
+
+.rodape h1{
+    font-size: 32px;
+    color: #000;
+}
+
+
+.rodape p{
+    font-size: 16px;
+    color:#000;
+}
+
+.rodape-contato{
+    text-align: center;
+    margin-bottom: 50px;
+    line-height: 40px;
+    font-weight: 600;    
+}
+
+.rodape-dev{
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    padding: 20px 0px;
+    background-color: #f1f3f7;
+}
+
+.rodape-dev span{
+    color: #2f86d6
+}
